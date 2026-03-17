@@ -1,0 +1,2 @@
+# next
+Practicing Next.js
